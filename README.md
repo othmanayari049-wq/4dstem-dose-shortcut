@@ -2,6 +2,8 @@
 
 Mohamed Othman Ayari, Department of Computer Science and Engineering, Qatar University ([ORCID 0009-0003-6565-630X](https://orcid.org/0009-0003-6565-630X))
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25653819.svg)](https://doi.org/10.5281/zenodo.25653819)
+
 Code, results and figures of the study. The paper has not been peer reviewed yet.
 
 Fragile materials are recorded with fewer electrons than robust ones. A classifier can therefore learn *how many electrons were used* instead of *what the material is*. The noise follows the same physics in every laboratory, so testing on another laboratory does not reveal the problem.

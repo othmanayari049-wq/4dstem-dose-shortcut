@@ -3,6 +3,7 @@ message: "If you use this code or these results, please cite it as below."
 type: software
 title: "Electron dose is a hidden shortcut in machine-learning classification of 4D-STEM diffraction patterns: code and results"
 version: "1.0"
+doi: 10.5281/zenodo.25653819
 date-released: "2026-12-26"
 authors:
   - family-names: "Ayari"
