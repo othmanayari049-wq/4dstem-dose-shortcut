@@ -1,5 +1,7 @@
 # Electron dose is a hidden shortcut in machine-learning classification of 4D-STEM diffraction patterns
 
+Mohamed Othman Ayari, Department of Computer Science and Engineering, Qatar University ([ORCID 0009-0003-6565-630X](https://orcid.org/0009-0003-6565-630X))
+
 Code, results and figures of the study. The paper has not been peer reviewed yet.
 
 Fragile materials are recorded with fewer electrons than robust ones. A classifier can therefore learn *how many electrons were used* instead of *what the material is*. The noise follows the same physics in every laboratory, so testing on another laboratory does not reveal the problem.
@@ -65,7 +67,10 @@ Run every command from the top folder. The Gd2O3 and gold scans need one extra s
 | `exp13.py`, `images.py`, `figures_paper.py` | training curves, network features, images, figures |
 
 ## Use of AI
-The code was written and run with the help of Claude (Anthropic), which also assisted with the literature search and the text. The authors are responsible for the content.
+The code was written and run with the help of Claude (Anthropic), which also assisted with the literature search and the text. The author is responsible for the content.
+
+## How to cite
+Use the "Cite this repository" button on GitHub, or see [CITATION.cff](CITATION.cff).
 
 ## Licence
 Code: MIT. The scans, and the pictures made from them, stay under the licences of their sources (see [DATA.md](DATA.md)).

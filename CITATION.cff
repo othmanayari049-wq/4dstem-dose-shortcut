@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+type: software
+title: "Electron dose is a hidden shortcut in machine-learning classification of 4D-STEM diffraction patterns: code and results"
+version: "1.0"
+date-released: "2026-12-26"
+authors:
+  - family-names: "Ayari"
+    given-names: "Mohamed Othman"
+    affiliation: "Department of Computer Science and Engineering, College of Engineering, Qatar University, Doha, Qatar"
+    orcid: "https://orcid.org/0009-0003-6565-630X"
+repository-code: "https://github.com/othmanayari049-wq/4dstem-dose-shortcut"
+license: MIT
+abstract: >-
+  Code, results and figures for a study of electron dose as a shortcut in machine-learning
+  classification of 4D-STEM diffraction patterns. Classifiers can learn the number of electrons
+  instead of the material, and testing on another laboratory does not reveal it. A dose-swap test
+  does. The MIT licence covers the code. Pictures and derived data made from published scans stay
+  under the licences of their sources, listed in DATA.md.
+keywords:
+  - 4D-STEM
+  - electron dose
+  - shortcut learning
+  - machine learning
+  - electron diffraction
+  - Poisson noise
