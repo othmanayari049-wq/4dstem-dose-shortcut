@@ -1,0 +1,9 @@
+/data/
+/cache/
+/you2026/
+__pycache__/
+*.pyc
+*.part
+*.aux
+*.log
+.venv/

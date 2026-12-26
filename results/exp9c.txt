@@ -1,0 +1,2 @@
+MIL-101 {'16 frames (6016 e)': 1.0, '16 frames cut to 770 e': 0.0, '2 frames (770 e)': 0.0, '6 frames (2274 e)': 1.0, '16 frames cut to 2274 e': 1.0}
+UiO-66 {'16 frames (5656 e)': 1.0, '16 frames cut to 693 e': 0.0, '2 frames (693 e)': 0.0, '6 frames (2167 e)': 0.905, '16 frames cut to 2167 e': 1.0}

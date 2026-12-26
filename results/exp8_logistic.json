@@ -1,0 +1,202 @@
+{
+ "8a": [
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 0,
+   "tie": [
+    1,
+    10
+   ],
+   "usual": 0.722,
+   "swapped": 0.496
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 0,
+   "tie": [
+    10,
+    1
+   ],
+   "usual": 0.835,
+   "swapped": 0.337
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 0,
+   "equal_ms": 1,
+   "equal": 0.598
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 0,
+   "equal_ms": 10,
+   "equal": 0.595
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 1,
+   "tie": [
+    1,
+    10
+   ],
+   "usual": 0.817,
+   "swapped": 0.157
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 1,
+   "tie": [
+    10,
+    1
+   ],
+   "usual": 0.7749999999999999,
+   "swapped": 0.273
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 1,
+   "equal_ms": 1,
+   "equal": 0.47100000000000003
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 1,
+   "equal_ms": 10,
+   "equal": 0.5
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 0,
+   "tie": [
+    1,
+    10
+   ],
+   "usual": 0.991,
+   "swapped": 0.5549999999999999
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 0,
+   "tie": [
+    10,
+    1
+   ],
+   "usual": 0.99,
+   "swapped": 0.706
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 0,
+   "equal_ms": 1,
+   "equal": 0.978
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 0,
+   "equal_ms": 10,
+   "equal": 0.979
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 1,
+   "tie": [
+    1,
+    10
+   ],
+   "usual": 0.718,
+   "swapped": 0.299
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 1,
+   "tie": [
+    10,
+    1
+   ],
+   "usual": 0.776,
+   "swapped": 0.28200000000000003
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 1,
+   "equal_ms": 1,
+   "equal": 0.589
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 1,
+   "equal_ms": 10,
+   "equal": 0.54
+  }
+ ],
+ "8b": [
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a1p6",
+   "test": "a3",
+   "real 1 ms": 0.04,
+   "real 10 ms": 0.542,
+   "10 ms, 90% removed": 0.0,
+   "ten 1 ms frames added": 0.55
+  },
+  {
+   "model": "logistic",
+   "seed": 0,
+   "train": "a3",
+   "test": "a1p6",
+   "real 1 ms": 0.012,
+   "real 10 ms": 0.496,
+   "10 ms, 90% removed": 0.008,
+   "ten 1 ms frames added": 0.504
+  }
+ ]
+}

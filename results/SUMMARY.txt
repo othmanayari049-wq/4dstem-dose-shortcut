@@ -1,0 +1,259 @@
+E1-3 ratio 1: unseen 0.392 [0.096, 0.723] swapped 0.392 [0.096, 0.723]
+E1-3 ratio 1.1: unseen 0.691 [0.468, 0.845] swapped 0.211 [0.072, 0.399]
+E1-3 ratio 1.2: unseen 0.906 [0.816, 0.963] swapped 0.067 [0.033, 0.129]
+E1-3 ratio 1.5: unseen 0.998 [0.994, 1.000] swapped 0.001 [0.000, 0.006]
+E1-3 ratio 2: unseen 1.000 [1.000, 1.000] swapped 0.000 [0.000, 0.000]
+E2b base 100 ratio 1: 0.316
+E2b base 100 ratio 1.2: 0.930
+E2b base 100 ratio 1.5: 0.999
+E2b base 100 ratio 2: 1.000
+E2b base 300 ratio 1: 0.353
+E2b base 300 ratio 1.2: 0.946
+E2b base 300 ratio 1.5: 1.000
+E2b base 300 ratio 2: 1.000
+E2b base 1000 ratio 1: 0.398
+E2b base 1000 ratio 1.2: 0.901
+E2b base 1000 ratio 1.5: 0.998
+E2b base 1000 ratio 2: 1.000
+E2b base 3000 ratio 1: 0.429
+E2b base 3000 ratio 1.2: 0.696
+E2b base 3000 ratio 1.5: 0.912
+E2b base 3000 ratio 2: 0.967
+E2b base 10000 ratio 1: 0.396
+E2b base 10000 ratio 1.2: 0.478
+E2b base 10000 ratio 1.5: 0.599
+E2b base 10000 ratio 2: 0.688
+E2b exceptions 0: follow 1.000 break nan
+E2b exceptions 1: follow 0.831 break 0.000
+E2b exceptions 2: follow 0.633 break 0.089
+E2b exceptions 3: follow 0.475 break 0.146
+E4 lr | raw counts | tied: 1.000 swapped 0.000
+E4 lr | raw counts | equal: 0.403
+E4 lr | divide by total | tied: 1.000 swapped 0.000
+E4 lr | divide by total | equal: 0.395
+E4 lr | divide by maximum | tied: 1.000 swapped 0.000
+E4 lr | divide by maximum | equal: 0.396
+E4 lr | z-score | tied: 0.722 swapped 0.190
+E4 lr | z-score | equal: 0.392
+E4 lr | log, scaled to max | tied: 1.000 swapped 0.000
+E4 lr | log, scaled to max | equal: 0.400
+E4 lr | square root of share | tied: 1.000 swapped 0.000
+E4 lr | square root of share | equal: 0.398
+E4 lr | clip 1-99 % to 0-1 | tied: 1.000 swapped 0.000
+E4 lr | clip 1-99 % to 0-1 | equal: 0.397
+E4 lr | median filter 3x3 | tied: 0.999 swapped 0.001
+E4 lr | median filter 3x3 | equal: 0.386
+E4 lr | Gaussian blur (2 px) | tied: 0.508 swapped 0.330
+E4 lr | Gaussian blur (2 px) | equal: 0.398
+E4 lr | bin 4x4 | tied: 0.617 swapped 0.278
+E4 lr | bin 4x4 | equal: 0.390
+E4 rf | raw counts | tied: 1.000 swapped 0.000
+E4 rf | raw counts | equal: 0.401
+E4 rf | divide by total | tied: 1.000 swapped 0.001
+E4 rf | divide by total | equal: 0.385
+E4 rf | divide by maximum | tied: 0.972 swapped 0.010
+E4 rf | divide by maximum | equal: 0.364
+E4 rf | z-score | tied: 0.573 swapped 0.283
+E4 rf | z-score | equal: 0.374
+E4 rf | log, scaled to max | tied: 0.997 swapped 0.003
+E4 rf | log, scaled to max | equal: 0.378
+E4 rf | square root of share | tied: 1.000 swapped 0.001
+E4 rf | square root of share | equal: 0.387
+E4 rf | clip 1-99 % to 0-1 | tied: 0.994 swapped 0.003
+E4 rf | clip 1-99 % to 0-1 | equal: 0.390
+E4 rf | median filter 3x3 | tied: 1.000 swapped 0.001
+E4 rf | median filter 3x3 | equal: 0.424
+E4 rf | Gaussian blur (2 px) | tied: 0.435 swapped 0.346
+E4 rf | Gaussian blur (2 px) | equal: 0.404
+E4 rf | bin 4x4 | tied: 0.514 swapped 0.272
+E4 rf | bin 4x4 | equal: 0.399
+E4 cnn | raw counts | tied: 1.000 swapped 0.000
+E4 cnn | raw counts | equal: 0.291
+E4 cnn | divide by total | tied: 1.000 swapped 0.000
+E4 cnn | divide by total | equal: 0.292
+E4 cnn | divide by maximum | tied: 1.000 swapped 0.000
+E4 cnn | z-score | tied: 0.989 swapped 0.007
+E4 cnn | log, scaled to max | tied: 1.000 swapped 0.000
+E4 cnn | square root of share | tied: 1.000 swapped 0.000
+E4 cnn | clip 1-99 % to 0-1 | tied: 1.000 swapped 0.000
+E4 cnn | median filter 3x3 | tied: 1.000 swapped 0.000
+E4 cnn | Gaussian blur (2 px) | tied: 0.486 swapped 0.326
+E4 cnn | bin 4x4 | tied: 0.601 swapped 0.228
+E5 logistic balanced: {'natural': 0.8014322916666667, 'matched90': 0.5072916666666667, 'matched1400': 0.5954427083333333}
+E5 network balanced natural: seeds [0.762, 0.614, 0.74] mean 0.705
+E5 network balanced matched90: seeds [0.415, 0.372, 0.386] mean 0.391
+E5 network balanced matched1400: seeds [0.544, 0.503, 0.494] mean 0.514
+E5 removal to 30000: network mean 0.020 min 0.000; logistic mean 0.027 min 0.000
+E5 removal to 10000: network mean 0.157 min 0.000; logistic mean 0.291 min 0.000
+E5 removal to 3000: network mean 0.932 min 0.388; logistic mean 0.560 min 0.031
+E5 removal to 1000: network mean 0.999 min 0.994; logistic mean 0.898 min 0.662
+E5 removal to 300: network mean 1.000 min 1.000; logistic mean 0.994 min 0.969
+E5 removal to 90: network mean 1.000 min 1.000; logistic mean 0.998 min 0.988
+E5 recorded Apoferritin: network seeds [0.0, 0.0, 0.0] logistic 0.00
+E5 recorded Zeolite-Beta: network seeds [0.0, 0.0, 0.0] logistic 0.49
+E5 recorded MOSS-6: network seeds [0.99, 1.0, 1.0] logistic 1.00
+E5 recorded Zr-BTB: network seeds [1.0, 1.0, 1.0] logistic 1.00
+E5 recorded MIL-101: network seeds [0.97, 0.0, 0.71] logistic 0.97
+E5 recorded UiO-66: network seeds [0.99, 0.0, 0.92] logistic 0.97
+E5 sensitivity, Li et al. grouped with Cornell: logistic 0.796 network 0.753
+E5 dose-only rule balanced 0.917
+E7 recorded at low dose (PdH-200k): network called high-dose 0.466 (seeds [0.26, 0.88, 0.26]); logistic 0.493
+E7 recorded at high dose (PdH-500k): network called high-dose 1.000 (seeds [1.0, 1.0, 1.0]); logistic 0.596
+E7 high-dose scan thinned by computer: network called high-dose 0.395 (seeds [0.24, 0.75, 0.19]); logistic 0.479
+E6 simple | train dose tied to label (5:1) | test usual doses: A 1.000 B 1.000 mean 1.000
+E6 simple | train dose tied to label (5:1) | test equal, low: A 0.500 B 0.500 mean 0.500
+E6 simple | train dose tied to label (5:1) | test equal, high: A 0.500 B 0.500 mean 0.500
+E6 simple | train dose tied to label (5:1) | test swapped doses: A 0.000 B 0.000 mean 0.000
+E6 simple | train matched dose | test usual doses: A 0.301 B 0.772 mean 0.537
+E6 simple | train matched dose | test equal, low: A 0.539 B 0.579 mean 0.559
+E6 simple | train matched dose | test equal, high: A 0.500 B 0.500 mean 0.500
+E6 simple | train matched dose | test swapped doses: A 0.738 B 0.307 mean 0.522
+E6 simple | train random low dose | test usual doses: A 0.419 B 0.581 mean 0.500
+E6 simple | train random low dose | test equal, low: A 0.544 B 0.550 mean 0.547
+E6 simple | train random low dose | test equal, high: A 0.542 B 0.632 mean 0.587
+E6 simple | train random low dose | test swapped doses: A 0.667 B 0.601 mean 0.634
+E6 simple | train ideal: all at high dose | test usual doses: A 0.266 B 0.811 mean 0.538
+E6 simple | train ideal: all at high dose | test equal, low: A 0.500 B 0.500 mean 0.500
+E6 simple | train ideal: all at high dose | test equal, high: A 0.529 B 0.702 mean 0.616
+E6 simple | train ideal: all at high dose | test swapped doses: A 0.764 B 0.392 mean 0.578
+E6 network | train dose tied to label (5:1) | test usual doses: A 1.000 B 1.000 mean 1.000
+E6 network | train dose tied to label (5:1) | test equal, low: A 0.500 B 0.500 mean 0.500
+E6 network | train dose tied to label (5:1) | test equal, high: A 0.500 B 0.500 mean 0.500
+E6 network | train dose tied to label (5:1) | test swapped doses: A 0.000 B 0.000 mean 0.000
+E6 network | train matched dose | test usual doses: A 0.319 B 0.434 mean 0.376
+E6 network | train matched dose | test equal, low: A 0.575 B 0.599 mean 0.587
+E6 network | train matched dose | test equal, high: A 0.500 B 0.617 mean 0.558
+E6 network | train matched dose | test swapped doses: A 0.756 B 0.782 mean 0.769
+E6 network | train random low dose | test usual doses: A 0.575 B 0.443 mean 0.509
+E6 network | train random low dose | test equal, low: A 0.529 B 0.555 mean 0.542
+E6 network | train random low dose | test equal, high: A 0.567 B 0.610 mean 0.588
+E6 network | train random low dose | test swapped doses: A 0.521 B 0.722 mean 0.621
+E6 network | train ideal: all at high dose | test usual doses: A 0.298 B 0.826 mean 0.562
+E6 network | train ideal: all at high dose | test equal, low: A 0.500 B 0.515 mean 0.508
+E6 network | train ideal: all at high dose | test equal, high: A 0.736 B 0.738 mean 0.737
+E6 network | train ideal: all at high dose | test swapped doses: A 0.937 B 0.427 mean 0.682
+E8a real 1 vs 10 ms, logistic: usual 0.828 (min 0.718) swapped 0.388 (max 0.706) equal exposure 0.656 (0.47-0.98) runs 8
+E8b logistic | real 1 ms | called 10 ms: 0.026 (0.012-0.040)
+E8b logistic | 10 ms, 90% removed | called 10 ms: 0.004 (0.000-0.008)
+E8b logistic | real 10 ms | called 10 ms: 0.519 (0.496-0.542)
+E8b logistic | ten 1 ms frames added | called 10 ms: 0.527 (0.504-0.550)
+E8a real 1 vs 10 ms, network: usual 0.990 (min 0.949) swapped 0.066 (max 0.323) equal exposure 0.662 (0.48-0.99) runs 24
+E8b network | real 1 ms | called 10 ms: 0.034 (0.000-0.088)
+E8b network | 10 ms, 90% removed | called 10 ms: 0.020 (0.000-0.068)
+E8b network | real 10 ms | called 10 ms: 0.975 (0.898-1.000)
+E8b network | ten 1 ms frames added | called 10 ms: 0.974 (0.900-1.000)
+E9 logistic | MIL-101|1 frames, 387 e | called high-dose: 0.000
+E9 logistic | MIL-101|2 frames, 770 e | called high-dose: 0.000
+E9 logistic | MIL-101|3 frames, 1150 e | called high-dose: 0.035
+E9 logistic | MIL-101|4 frames, 1544 e | called high-dose: 0.518
+E9 logistic | MIL-101|6 frames, 2274 e | called high-dose: 1.000
+E9 logistic | MIL-101|9 frames, 3546 e | called high-dose: 1.000
+E9 logistic | MIL-101|16 frames, 6016 e | called high-dose: 1.000
+E9 logistic | UiO-66|1 frames, 348 e | called high-dose: 0.000
+E9 logistic | UiO-66|2 frames, 693 e | called high-dose: 0.000
+E9 logistic | UiO-66|3 frames, 1088 e | called high-dose: 0.000
+E9 logistic | UiO-66|4 frames, 1444 e | called high-dose: 0.231
+E9 logistic | UiO-66|6 frames, 2167 e | called high-dose: 0.904
+E9 logistic | UiO-66|9 frames, 3196 e | called high-dose: 1.000
+E9 logistic | UiO-66|16 frames, 5656 e | called high-dose: 1.000
+E9 network | MIL-101|1 frames, 387 e | called high-dose: 0.000
+E9 network | MIL-101|2 frames, 770 e | called high-dose: 0.000
+E9 network | MIL-101|3 frames, 1150 e | called high-dose: 0.024
+E9 network | MIL-101|4 frames, 1544 e | called high-dose: 0.479
+E9 network | MIL-101|6 frames, 2274 e | called high-dose: 0.993
+E9 network | MIL-101|9 frames, 3546 e | called high-dose: 1.000
+E9 network | MIL-101|16 frames, 6016 e | called high-dose: 1.000
+E9 network | UiO-66|1 frames, 348 e | called high-dose: 0.000
+E9 network | UiO-66|2 frames, 693 e | called high-dose: 0.000
+E9 network | UiO-66|3 frames, 1088 e | called high-dose: 0.000
+E9 network | UiO-66|4 frames, 1444 e | called high-dose: 0.197
+E9 network | UiO-66|6 frames, 2167 e | called high-dose: 0.892
+E9 network | UiO-66|9 frames, 3196 e | called high-dose: 1.000
+E9 network | UiO-66|16 frames, 5656 e | called high-dose: 1.000
+E9 control MIL-101 | 16 frames (6016 e): 1.000
+E9 control MIL-101 | 16 frames cut to 770 e: 0.000
+E9 control MIL-101 | 2 frames (770 e): 0.000
+E9 control MIL-101 | 6 frames (2274 e): 1.000
+E9 control MIL-101 | 16 frames cut to 2274 e: 1.000
+E9 control UiO-66 | 16 frames (5656 e): 1.000
+E9 control UiO-66 | 16 frames cut to 693 e: 0.000
+E9 control UiO-66 | 2 frames (693 e): 0.000
+E9 control UiO-66 | 6 frames (2167 e): 0.905
+E9 control UiO-66 | 16 frames cut to 2167 e: 1.000
+E10 frozen resnet18.a1_in1k: tied 0.993 swapped 0.003 equal 0.386
+E10 frozen convnext_tiny.fb_in1k: tied 0.996 swapped 0.002 equal 0.408
+E10 frozen vit_small_patch14_dinov2.lvd142m: tied 0.999 swapped 0.001 equal 0.371
+E10 ResNet-18 end to end: tied 1.000 (min 0.994) swapped 0.000 (max 0.000) equal 0.586; 20 splits x unseen group
+E11 EPFL + Berkeley + Julich as one group: logistic 0.834 network seeds [0.808, 0.656, 0.793]; removal to 1000 called sensitive: 1.000
+E12a logistic | Au|1 frames, 2852 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a logistic | Au|2 frames, 5688 counts | called high-dose class: 0.710 (0.500-0.860)
+E12a logistic | Au|3 frames, 8540 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Au|4 frames, 11402 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Au|6 frames, 17078 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Au|9 frames, 25599 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Au|16 frames, 45150 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Au|cut frames, 2688 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a logistic | Gd2O3|1 frames, 223 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a logistic | Gd2O3|2 frames, 447 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a logistic | Gd2O3|4 frames, 892 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a logistic | Gd2O3|6 frames, 1338 counts | called high-dose class: 0.184 (0.130-0.230)
+E12a logistic | Gd2O3|9 frames, 2006 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Gd2O3|16 frames, 3599 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Gd2O3|36 frames, 8036 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Gd2O3|100 frames, 22232 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Gd2O3|169 frames, 37687 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a logistic | Gd2O3|cut frames, 213 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a network | Au|1 frames, 2852 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a network | Au|2 frames, 5688 counts | called high-dose class: 0.527 (0.430-0.610)
+E12a network | Au|3 frames, 8540 counts | called high-dose class: 0.999 (0.995-1.000)
+E12a network | Au|4 frames, 11402 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Au|6 frames, 17078 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Au|9 frames, 25599 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Au|16 frames, 45150 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Au|cut frames, 2688 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a network | Gd2O3|1 frames, 223 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a network | Gd2O3|2 frames, 447 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a network | Gd2O3|4 frames, 892 counts | called high-dose class: 0.000 (0.000-0.000)
+E12a network | Gd2O3|6 frames, 1338 counts | called high-dose class: 0.216 (0.185-0.240)
+E12a network | Gd2O3|9 frames, 2006 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Gd2O3|16 frames, 3599 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Gd2O3|36 frames, 8036 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Gd2O3|100 frames, 22232 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Gd2O3|169 frames, 37687 counts | called high-dose class: 1.000 (1.000-1.000)
+E12a network | Gd2O3|cut frames, 213 counts | called high-dose class: 0.000 (0.000-0.000)
+E12b logistic | Au|1 frames, 2852 counts | called beam-sensitive: 0.465 (0.465-0.465)
+E12b logistic | Au|2 frames, 5688 counts | called beam-sensitive: 0.240 (0.240-0.240)
+E12b logistic | Au|3 frames, 8540 counts | called beam-sensitive: 0.180 (0.180-0.180)
+E12b logistic | Au|4 frames, 11402 counts | called beam-sensitive: 0.080 (0.080-0.080)
+E12b logistic | Au|6 frames, 17078 counts | called beam-sensitive: 0.060 (0.060-0.060)
+E12b logistic | Au|9 frames, 25599 counts | called beam-sensitive: 0.050 (0.050-0.050)
+E12b logistic | Au|16 frames, 45150 counts | called beam-sensitive: 0.010 (0.010-0.010)
+E12b logistic | Au|cut frames, 2688 counts | called beam-sensitive: 0.975 (0.975-0.975)
+E12b logistic | Gd2O3|1 frames, 223 counts | called beam-sensitive: 0.975 (0.975-0.975)
+E12b logistic | Gd2O3|2 frames, 447 counts | called beam-sensitive: 0.990 (0.990-0.990)
+E12b logistic | Gd2O3|4 frames, 892 counts | called beam-sensitive: 0.965 (0.965-0.965)
+E12b logistic | Gd2O3|6 frames, 1338 counts | called beam-sensitive: 0.950 (0.950-0.950)
+E12b logistic | Gd2O3|9 frames, 2006 counts | called beam-sensitive: 0.935 (0.935-0.935)
+E12b logistic | Gd2O3|16 frames, 3599 counts | called beam-sensitive: 0.920 (0.920-0.920)
+E12b logistic | Gd2O3|36 frames, 8036 counts | called beam-sensitive: 0.855 (0.855-0.855)
+E12b logistic | Gd2O3|100 frames, 22232 counts | called beam-sensitive: 0.595 (0.595-0.595)
+E12b logistic | Gd2O3|169 frames, 37687 counts | called beam-sensitive: 0.335 (0.335-0.335)
+E12b logistic | Gd2O3|cut frames, 213 counts | called beam-sensitive: 1.000 (1.000-1.000)
+E12b network | Au|1 frames, 2852 counts | called beam-sensitive: 0.997 (0.990-1.000)
+E12b network | Au|2 frames, 5688 counts | called beam-sensitive: 0.320 (0.275-0.375)
+E12b network | Au|3 frames, 8540 counts | called beam-sensitive: 0.027 (0.020-0.035)
+E12b network | Au|4 frames, 11402 counts | called beam-sensitive: 0.008 (0.005-0.015)
+E12b network | Au|6 frames, 17078 counts | called beam-sensitive: 0.007 (0.005-0.010)
+E12b network | Au|9 frames, 25599 counts | called beam-sensitive: 0.015 (0.005-0.025)
+E12b network | Au|16 frames, 45150 counts | called beam-sensitive: 0.032 (0.005-0.070)
+E12b network | Au|cut frames, 2688 counts | called beam-sensitive: 0.988 (0.975-1.000)
+E12b network | Gd2O3|1 frames, 223 counts | called beam-sensitive: 1.000 (1.000-1.000)
+E12b network | Gd2O3|2 frames, 447 counts | called beam-sensitive: 1.000 (1.000-1.000)
+E12b network | Gd2O3|4 frames, 892 counts | called beam-sensitive: 1.000 (1.000-1.000)
+E12b network | Gd2O3|6 frames, 1338 counts | called beam-sensitive: 1.000 (1.000-1.000)
+E12b network | Gd2O3|9 frames, 2006 counts | called beam-sensitive: 1.000 (1.000-1.000)
+E12b network | Gd2O3|16 frames, 3599 counts | called beam-sensitive: 0.943 (0.910-0.965)
+E12b network | Gd2O3|36 frames, 8036 counts | called beam-sensitive: 0.243 (0.180-0.300)
+E12b network | Gd2O3|100 frames, 22232 counts | called beam-sensitive: 0.293 (0.120-0.475)
+E12b network | Gd2O3|169 frames, 37687 counts | called beam-sensitive: 0.475 (0.240-0.795)
+E12b network | Gd2O3|cut frames, 213 counts | called beam-sensitive: 1.000 (1.000-1.000)

@@ -1,0 +1,202 @@
+{
+ "8a": [
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 0,
+   "tie": [
+    1,
+    10
+   ],
+   "usual": 1.0,
+   "swapped": 0.077
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 0,
+   "tie": [
+    10,
+    1
+   ],
+   "usual": 1.0,
+   "swapped": 0.096
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 0,
+   "equal_ms": 1,
+   "equal": 0.984
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 0,
+   "equal_ms": 10,
+   "equal": 0.903
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 1,
+   "tie": [
+    1,
+    10
+   ],
+   "usual": 0.98,
+   "swapped": 0.037
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 1,
+   "tie": [
+    10,
+    1
+   ],
+   "usual": 0.9670000000000001,
+   "swapped": 0.015
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 1,
+   "equal_ms": 1,
+   "equal": 0.481
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "axis": 1,
+   "equal_ms": 10,
+   "equal": 0.501
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 0,
+   "tie": [
+    1,
+    10
+   ],
+   "usual": 1.0,
+   "swapped": 0.212
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 0,
+   "tie": [
+    10,
+    1
+   ],
+   "usual": 1.0,
+   "swapped": 0.029
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 0,
+   "equal_ms": 1,
+   "equal": 0.607
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 0,
+   "equal_ms": 10,
+   "equal": 0.761
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 1,
+   "tie": [
+    1,
+    10
+   ],
+   "usual": 0.981,
+   "swapped": 0.006
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 1,
+   "tie": [
+    10,
+    1
+   ],
+   "usual": 0.993,
+   "swapped": 0.026
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 1,
+   "equal_ms": 1,
+   "equal": 0.544
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "axis": 1,
+   "equal_ms": 10,
+   "equal": 0.5529999999999999
+  }
+ ],
+ "8b": [
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a1p6",
+   "test": "a3",
+   "real 1 ms": 0.068,
+   "real 10 ms": 1.0,
+   "10 ms, 90% removed": 0.008,
+   "ten 1 ms frames added": 1.0
+  },
+  {
+   "model": "network",
+   "seed": 2,
+   "train": "a3",
+   "test": "a1p6",
+   "real 1 ms": 0.0,
+   "real 10 ms": 0.96,
+   "10 ms, 90% removed": 0.0,
+   "ten 1 ms frames added": 0.966
+  }
+ ]
+}

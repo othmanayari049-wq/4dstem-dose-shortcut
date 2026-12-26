@@ -1,0 +1,1 @@
+convnext_tiny.fb_in1k: unseen lab, ratio 2: tied 0.996, swapped 0.002, equal dose 0.408  (280 runs)

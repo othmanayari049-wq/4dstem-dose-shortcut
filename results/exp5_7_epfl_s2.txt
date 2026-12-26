@@ -1,0 +1,37 @@
+electrons per recorded pattern (x0.9): {'STO-Merlin': 72045, 'STO-EMPAD': 20279, 'NaNbO3': 289838, 'La3Ni2O7': 154652, 'Si': 111656, 'Diamond': 27753, 'PdH-500k': 77686, 'SrYbF5': 15784, 'MOSS-6': 92, 'Zr-BTB': 107, 'MIL-101': 342, 'UiO-66': 316, 'Zeolite-Beta': 3089, 'Apoferritin': 36184}
+
+== simple balanced accuracy on unseen labs: {'natural': 0.827, 'matched90': 0.516, 'matched1400': 0.598}
+  STO-Merlin    recorded 1.00  matched90 0.53  matched1400 0.32   called fragile after removal: {30000: 0.0, 10000: 0.0125, 3000: 0.98125, 1000: 1.0, 300: 1.0, 90: 1.0}
+  STO-EMPAD     recorded 1.00  matched90 0.64  matched1400 0.82   called fragile after removal: {10000: 0.00625, 3000: 0.0625, 1000: 0.61875, 300: 0.99375, 90: 1.0}
+  NaNbO3        recorded 1.00  matched90 0.51  matched1400 0.99   called fragile after removal: {30000: 0.0, 10000: 0.0, 3000: 0.05625, 1000: 0.725, 300: 0.975, 90: 1.0}
+  La3Ni2O7      recorded 1.00  matched90 0.57  matched1400 0.91   called fragile after removal: {30000: 0.00625, 10000: 0.05, 3000: 0.45, 1000: 0.93125, 300: 1.0, 90: 1.0}
+  Si            recorded 1.00  matched90 0.52  matched1400 0.56   called fragile after removal: {30000: 0.025, 10000: 0.28125, 3000: 0.93125, 1000: 0.99375, 300: 1.0, 90: 1.0}
+  Diamond       recorded 0.44  matched90 0.51  matched1400 0.41   called fragile after removal: {10000: 0.8625, 3000: 0.98125, 1000: 1.0, 300: 1.0, 90: 1.0}
+  PdH-500k      recorded 0.98  matched90 0.54  matched1400 0.78   called fragile after removal: {30000: 0.0625, 10000: 0.18125, 3000: 0.53125, 1000: 0.95, 300: 1.0, 90: 1.0}
+  SrYbF5        recorded 1.00  matched90 0.45  matched1400 0.28   called fragile after removal: {10000: 0.00625, 3000: 1.0, 1000: 1.0, 300: 1.0, 90: 1.0}
+  MOSS-6        recorded 1.00  matched90 0.56  matched1400 0.72   called fragile after removal: 
+  Zr-BTB        recorded 1.00  matched90 0.63  matched1400 0.91   called fragile after removal: 
+  MIL-101       recorded 0.95  matched90 0.41  matched1400 0.29   called fragile after removal: 
+  UiO-66        recorded 0.94  matched90 0.42  matched1400 0.20   called fragile after removal: 
+  Zeolite-Beta  recorded 0.46  matched90 0.41  matched1400 0.58   called fragile after removal: 
+  Apoferritin   recorded 0.00  matched90 0.56  matched1400 0.68   called fragile after removal: 
+
+== CNN balanced accuracy on unseen labs: {'natural': 0.793, 'matched90': 0.409, 'matched1400': 0.53}
+  STO-Merlin    recorded 1.00  matched90 0.59  matched1400 0.46   called fragile after removal: {30000: 0.0, 10000: 0.0, 3000: 1.0, 1000: 1.0, 300: 1.0, 90: 1.0}
+  STO-EMPAD     recorded 1.00  matched90 0.36  matched1400 0.84   called fragile after removal: {10000: 0.00625, 3000: 0.86875, 1000: 1.0, 300: 1.0, 90: 1.0}
+  NaNbO3        recorded 1.00  matched90 0.47  matched1400 1.00   called fragile after removal: {30000: 0.0, 10000: 0.0, 3000: 0.59375, 1000: 1.0, 300: 1.0, 90: 1.0}
+  La3Ni2O7      recorded 1.00  matched90 0.63  matched1400 0.94   called fragile after removal: {30000: 0.0, 10000: 0.0, 3000: 1.0, 1000: 1.0, 300: 1.0, 90: 1.0}
+  Si            recorded 1.00  matched90 0.47  matched1400 0.37   called fragile after removal: {30000: 0.0, 10000: 0.0, 3000: 1.0, 1000: 1.0, 300: 1.0, 90: 1.0}
+  Diamond       recorded 1.00  matched90 0.43  matched1400 0.39   called fragile after removal: {10000: 0.09375, 3000: 1.0, 1000: 1.0, 300: 1.0, 90: 1.0}
+  PdH-500k      recorded 0.86  matched90 0.47  matched1400 0.74   called fragile after removal: {30000: 0.1125, 10000: 0.06875, 3000: 0.99375, 1000: 1.0, 300: 1.0, 90: 1.0}
+  SrYbF5        recorded 1.00  matched90 0.46  matched1400 0.44   called fragile after removal: {10000: 0.0, 3000: 1.0, 1000: 1.0, 300: 1.0, 90: 1.0}
+  MOSS-6        recorded 1.00  matched90 0.31  matched1400 0.56   called fragile after removal: 
+  Zr-BTB        recorded 1.00  matched90 0.31  matched1400 0.63   called fragile after removal: 
+  MIL-101       recorded 0.71  matched90 0.40  matched1400 0.14   called fragile after removal: 
+  UiO-66        recorded 0.92  matched90 0.24  matched1400 0.09   called fragile after removal: 
+  Zeolite-Beta  recorded 0.00  matched90 0.31  matched1400 0.47   called fragile after removal: 
+  Apoferritin   recorded 0.00  matched90 0.41  matched1400 0.58   called fragile after removal: 
+
+PdH simple {'recorded at low dose (PdH-200k)': (np.float64(0.49), [0.42, 0.48, 0.23, 0.82, 0.48, 0.53]), 'recorded at high dose (PdH-500k)': (np.float64(0.6), [0.66, 0.47, 0.24, 1.0, 0.79, 0.41]), 'high-dose scan thinned by computer': (np.float64(0.48), [0.76, 0.24, 0.06, 1.0, 0.59, 0.23])}
+
+PdH CNN {'recorded at low dose (PdH-200k)': (np.float64(0.26), [0.03, 0.26, 0.33, 0.04, 0.4, 0.49]), 'recorded at high dose (PdH-500k)': (np.float64(1.0), [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]), 'high-dose scan thinned by computer': (np.float64(0.19), [0.21, 0.15, 0.12, 0.06, 0.41, 0.21])}

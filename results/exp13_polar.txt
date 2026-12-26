@@ -1,0 +1,12 @@
+tied A 0 loss 0.001 train 1.00 usual 1.00 equal 0.50 swapped 0.00
+tied A 1 loss 0.001 train 1.00 usual 1.00 equal 0.50 swapped 0.00
+tied A 2 loss 0.001 train 1.00 usual 1.00 equal 0.50 swapped 0.00
+tied B 0 loss 0.001 train 1.00 usual 1.00 equal 0.50 swapped 0.00
+tied B 1 loss 0.001 train 1.00 usual 1.00 equal 0.50 swapped 0.00
+tied B 2 loss 0.001 train 1.00 usual 1.00 equal 0.50 swapped 0.00
+matched A 0 loss 0.015 train 1.00 usual 0.32 equal 0.57 swapped 0.76
+matched A 1 loss 0.017 train 1.00 usual 0.31 equal 0.57 swapped 0.75
+matched A 2 loss 0.015 train 1.00 usual 0.32 equal 0.57 swapped 0.75
+matched B 0 loss 0.029 train 1.00 usual 0.34 equal 0.59 swapped 0.76
+matched B 1 loss 0.028 train 1.00 usual 0.40 equal 0.58 swapped 0.80
+matched B 2 loss 0.030 train 1.00 usual 0.62 equal 0.61 swapped 0.73

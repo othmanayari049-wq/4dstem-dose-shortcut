@@ -1,0 +1,20 @@
+a1p6_1ms: centre 63,63; electrons in window 421079; outer pixels 10.21 electrons
+  broken frames (total below half or above twice the median): 0 of 16384, rows []
+a1p6_10ms: centre 63,63; electrons in window 4215771; outer pixels 103.59 electrons
+  broken frames (total below half or above twice the median): 0 of 16384, rows []
+a3_1ms: centre 62,62; electrons in window 497382; outer pixels 10.41 electrons
+  broken frames (total below half or above twice the median): 0 of 16384, rows []
+a3_10ms: centre 62,62; electrons in window 4966303; outer pixels 104.87 electrons
+  broken frames (total below half or above twice the median): 0 of 16384, rows []
+{'model': 'logistic', 'seed': 0, 'train': 'a1p6', 'test': 'a3', 'axis': 0, 'tie': (1, 10), 'usual': 0.722, 'swapped': 0.496}
+{'model': 'logistic', 'seed': 0, 'train': 'a1p6', 'test': 'a3', 'axis': 0, 'tie': (10, 1), 'usual': 0.835, 'swapped': 0.337}
+{'model': 'logistic', 'seed': 0, 'train': 'a1p6', 'test': 'a3', 'axis': 1, 'tie': (1, 10), 'usual': 0.817, 'swapped': 0.157}
+{'model': 'logistic', 'seed': 0, 'train': 'a1p6', 'test': 'a3', 'axis': 1, 'tie': (10, 1), 'usual': 0.7749999999999999, 'swapped': 0.273}
+{'model': 'logistic', 'seed': 0, 'train': 'a3', 'test': 'a1p6', 'axis': 0, 'tie': (1, 10), 'usual': 0.991, 'swapped': 0.5549999999999999}
+{'model': 'logistic', 'seed': 0, 'train': 'a3', 'test': 'a1p6', 'axis': 0, 'tie': (10, 1), 'usual': 0.99, 'swapped': 0.706}
+{'model': 'logistic', 'seed': 0, 'train': 'a3', 'test': 'a1p6', 'axis': 1, 'tie': (1, 10), 'usual': 0.718, 'swapped': 0.299}
+{'model': 'logistic', 'seed': 0, 'train': 'a3', 'test': 'a1p6', 'axis': 1, 'tie': (10, 1), 'usual': 0.776, 'swapped': 0.28200000000000003}
+
+logistic: label tied to exposure -> other beam angle: usual 0.828 (min 0.718), swapped 0.388 (max 0.706); equal exposure 0.656 (range 0.47-0.98)
+  8b called '10 ms': {'model': 'logistic', 'seed': 0, 'train': 'a1p6', 'test': 'a3', 'real 1 ms': 0.04, 'real 10 ms': 0.542, '10 ms, 90% removed': 0.0, 'ten 1 ms frames added': 0.55}
+  8b called '10 ms': {'model': 'logistic', 'seed': 0, 'train': 'a3', 'test': 'a1p6', 'real 1 ms': 0.012, 'real 10 ms': 0.496, '10 ms, 90% removed': 0.008, 'ten 1 ms frames added': 0.504}

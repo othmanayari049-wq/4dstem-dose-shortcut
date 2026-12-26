@@ -1,0 +1,28 @@
+Au   1 frames: median 2930 counts in the beam disk
+Au   2 frames: median 5833 counts in the beam disk
+Au   3 frames: median 8705 counts in the beam disk
+Au   4 frames: median 11591 counts in the beam disk
+Au   6 frames: median 17296 counts in the beam disk
+Au   9 frames: median 26202 counts in the beam disk
+Au  16 frames: median 46699 counts in the beam disk
+Gd2O3   1 frames: median 238 counts in the beam disk
+Gd2O3   2 frames: median 479 counts in the beam disk
+Gd2O3   4 frames: median 984 counts in the beam disk
+Gd2O3   6 frames: median 1468 counts in the beam disk
+Gd2O3   9 frames: median 2200 counts in the beam disk
+Gd2O3  16 frames: median 3904 counts in the beam disk
+Gd2O3  36 frames: median 8751 counts in the beam disk
+Gd2O3 100 frames: median 24361 counts in the beam disk
+Gd2O3 169 frames: median 41514 counts in the beam disk
+12a logistic, trained at (1000, 2000), called high-dose class | Gd2O3: 1f/238: 0.00 (0.00-0.00)  2f/479: 0.00 (0.00-0.00)  4f/984: 0.00 (0.00-0.00)  6f/1468: 0.61 (0.56-0.65)  9f/2200: 1.00 (1.00-1.00)  16f/3904: 1.00 (1.00-1.00)  36f/8751: 1.00 (1.00-1.00)  100f/24361: 1.00 (1.00-1.00)  169f/41514: 1.00 (1.00-1.00)  cutf/229: 0.00 (0.00-0.00)
+12a network, trained at (1000, 2000), called high-dose class | Gd2O3: 1f/238: 0.00 (0.00-0.00)  2f/479: 0.00 (0.00-0.00)  4f/984: 0.00 (0.00-0.00)  6f/1468: 0.60 (0.58-0.63)  9f/2200: 1.00 (1.00-1.00)  16f/3904: 1.00 (1.00-1.00)  36f/8751: 1.00 (1.00-1.00)  100f/24361: 1.00 (1.00-1.00)  169f/41514: 1.00 (1.00-1.00)  cutf/229: 0.00 (0.00-0.00)
+12a logistic, trained at (4000, 8000), called high-dose class | Au: 1f/2930: 0.00 (0.00-0.00)  2f/5833: 0.81 (0.64-0.92)  3f/8705: 1.00 (1.00-1.00)  4f/11591: 1.00 (1.00-1.00)  6f/17296: 1.00 (1.00-1.00)  9f/26202: 1.00 (1.00-1.00)  16f/46699: 1.00 (1.00-1.00)  cutf/2788: 0.00 (0.00-0.00)
+12a network, trained at (4000, 8000), called high-dose class | Au: 1f/2930: 0.00 (0.00-0.00)  2f/5833: 0.65 (0.56-0.74)  3f/8705: 1.00 (0.99-1.00)  4f/11591: 1.00 (0.99-1.00)  6f/17296: 1.00 (1.00-1.00)  9f/26202: 1.00 (1.00-1.00)  16f/46699: 1.00 (1.00-1.00)  cutf/2788: 0.00 (0.00-0.00)
+12b logistic, called beam-sensitive | Au: 1f/2930: 0.47 (0.47-0.47)  2f/5833: 0.23 (0.23-0.23)  3f/8705: 0.18 (0.18-0.18)  4f/11591: 0.11 (0.11-0.11)  6f/17296: 0.04 (0.04-0.04)  9f/26202: 0.04 (0.04-0.04)  16f/46699: 0.01 (0.01-0.01)  cutf/2788: 0.97 (0.97-0.97)
+12b logistic, called beam-sensitive | Gd2O3: 1f/238: 0.97 (0.97-0.97)  2f/479: 0.98 (0.98-0.98)  4f/984: 0.95 (0.95-0.95)  6f/1468: 0.93 (0.93-0.93)  9f/2200: 0.95 (0.95-0.95)  16f/3904: 0.93 (0.93-0.93)  36f/8751: 0.83 (0.83-0.83)  100f/24361: 0.57 (0.57-0.57)  169f/41514: 0.29 (0.29-0.29)  cutf/229: 1.00 (1.00-1.00)
+12b network, called beam-sensitive | Au: 1f/2930: 0.99 (0.98-1.00)  2f/5833: 0.28 (0.26-0.29)  3f/8705: 0.02 (0.00-0.04)  4f/11591: 0.01 (0.00-0.01)  6f/17296: 0.00 (0.00-0.01)  9f/26202: 0.01 (0.00-0.02)  16f/46699: 0.05 (0.01-0.09)  cutf/2788: 0.99 (0.98-1.00)
+12b network, called beam-sensitive | Gd2O3: 1f/238: 1.00 (1.00-1.00)  2f/479: 1.00 (1.00-1.00)  4f/984: 1.00 (1.00-1.00)  6f/1468: 1.00 (1.00-1.00)  9f/2200: 1.00 (1.00-1.00)  16f/3904: 0.89 (0.81-0.94)  36f/8751: 0.25 (0.17-0.30)  100f/24361: 0.32 (0.16-0.56)  169f/41514: 0.52 (0.28-0.81)  cutf/229: 1.00 (1.00-1.00)
+
+real	11m5.013s
+user	11m27.651s
+sys	0m5.084s

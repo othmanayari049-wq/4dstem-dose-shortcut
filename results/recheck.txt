@@ -1,0 +1,5 @@
+one-number check, dose ratio 1: unseen lab 0.479, dose swapped 0.478
+one-number check, dose ratio 1.2: unseen lab 0.668, dose swapped 0.391
+one-number check, dose ratio 1.5: unseen lab 0.841, dose swapped 0.220
+one-number check, dose ratio 2: unseen lab 0.924, dose swapped 0.101
+one-number check, dose ratio 5: unseen lab 0.948, dose swapped 0.068

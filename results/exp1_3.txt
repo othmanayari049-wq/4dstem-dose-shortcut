@@ -1,0 +1,7 @@
+ratio     1: unseen lab 0.392 (range over 35 splits 0.096-0.723)   dose swapped 0.392
+ratio  1.05: unseen lab 0.506 (range over 35 splits 0.204-0.733)   dose swapped 0.334
+ratio   1.1: unseen lab 0.691 (range over 35 splits 0.468-0.845)   dose swapped 0.211
+ratio   1.2: unseen lab 0.906 (range over 35 splits 0.816-0.963)   dose swapped 0.067
+ratio   1.5: unseen lab 0.998 (range over 35 splits 0.994-1.000)   dose swapped 0.001
+ratio     2: unseen lab 1.000 (range over 35 splits 1.000-1.000)   dose swapped 0.000
+ratio     5: unseen lab 1.000 (range over 35 splits 1.000-1.000)   dose swapped 0.000

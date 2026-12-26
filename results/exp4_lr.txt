@@ -1,0 +1,20 @@
+lr  raw counts              tied   unseen lab 1.000  swapped 0.000
+lr  raw counts              equal  unseen lab 0.403
+lr  divide by total         tied   unseen lab 1.000  swapped 0.000
+lr  divide by total         equal  unseen lab 0.395
+lr  divide by maximum       tied   unseen lab 1.000  swapped 0.000
+lr  divide by maximum       equal  unseen lab 0.396
+lr  z-score                 tied   unseen lab 0.722  swapped 0.190
+lr  z-score                 equal  unseen lab 0.392
+lr  log, scaled to max      tied   unseen lab 1.000  swapped 0.000
+lr  log, scaled to max      equal  unseen lab 0.400
+lr  square root of share    tied   unseen lab 1.000  swapped 0.000
+lr  square root of share    equal  unseen lab 0.398
+lr  clip 1-99 % to 0-1      tied   unseen lab 1.000  swapped 0.000
+lr  clip 1-99 % to 0-1      equal  unseen lab 0.397
+lr  median filter 3x3       tied   unseen lab 0.999  swapped 0.001
+lr  median filter 3x3       equal  unseen lab 0.386
+lr  Gaussian blur (2 px)    tied   unseen lab 0.508  swapped 0.330
+lr  Gaussian blur (2 px)    equal  unseen lab 0.398
+lr  bin 4x4                 tied   unseen lab 0.617  swapped 0.278
+lr  bin 4x4                 equal  unseen lab 0.390

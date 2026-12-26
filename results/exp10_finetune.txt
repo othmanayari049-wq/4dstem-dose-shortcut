@@ -1,0 +1,22 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+161 s {'split': (0, 1, 2, 3), 'unseen': 'K3', 'tied': [1.0, 1.0, 1.0], 'swapped': [0.0, 0.0, 0.0], 'equal': [0.6187499761581421, 0.5874999761581421, 0.862500011920929]}
+347 s {'split': (0, 1, 2, 3), 'unseen': 'Cornell', 'tied': [1.0, 1.0], 'swapped': [0.0, 0.0], 'equal': [0.9937499761581421, 0.3687500059604645]}
+558 s {'split': (0, 1, 2, 3), 'unseen': 'Strauch', 'tied': [1.0], 'swapped': [0.0], 'equal': [0.39375001192092896]}
+772 s {'split': (0, 1, 2, 3), 'unseen': 'Sadri', 'tied': [1.0], 'swapped': [0.0], 'equal': [0.893750011920929]}
+987 s {'split': (0, 1, 2, 3), 'unseen': 'Ribet', 'tied': [1.0], 'swapped': [0.0], 'equal': [0.918749988079071]}
+1147 s {'split': (0, 1, 4, 5), 'unseen': 'K3', 'tied': [1.0, 1.0, 1.0], 'swapped': [0.0, 0.0, 0.0], 'equal': [0.7437499761581421, 0.5625, 0.09375]}
+1332 s {'split': (0, 1, 4, 5), 'unseen': 'Cornell', 'tied': [1.0, 1.0], 'swapped': [0.0, 0.0], 'equal': [0.4937500059604645, 0.550000011920929]}
+1540 s {'split': (0, 1, 4, 5), 'unseen': 'Strauch', 'tied': [1.0], 'swapped': [0.0], 'equal': [0.9125000238418579]}
+1746 s {'split': (0, 1, 4, 5), 'unseen': 'Sadri', 'tied': [1.0], 'swapped': [0.0], 'equal': [0.35624998807907104]}
+1951 s {'split': (0, 1, 4, 5), 'unseen': 'Ribet', 'tied': [0.9937499761581421], 'swapped': [0.0], 'equal': [0.03125]}
+2035 s {'split': (0, 2, 3, 7), 'unseen': 'K3', 'tied': [1.0, 1.0, 1.0], 'swapped': [0.0, 0.0, 0.0]}
+2129 s {'split': (0, 2, 3, 7), 'unseen': 'Cornell', 'tied': [1.0, 1.0], 'swapped': [0.0, 0.0]}
+2234 s {'split': (0, 2, 3, 7), 'unseen': 'Strauch', 'tied': [1.0], 'swapped': [0.0]}
+2340 s {'split': (0, 2, 3, 7), 'unseen': 'Sadri', 'tied': [1.0], 'swapped': [0.0]}
+2441 s {'split': (0, 2, 3, 7), 'unseen': 'Ribet', 'tied': [1.0], 'swapped': [0.0]}
+2521 s {'split': (0, 3, 4, 7), 'unseen': 'K3', 'tied': [1.0, 1.0, 1.0], 'swapped': [0.0, 0.0, 0.0]}
+2614 s {'split': (0, 3, 4, 7), 'unseen': 'Cornell', 'tied': [1.0, 1.0], 'swapped': [0.0, 0.0]}
+2720 s {'split': (0, 3, 4, 7), 'unseen': 'Strauch', 'tied': [1.0], 'swapped': [0.0]}
+2826 s {'split': (0, 3, 4, 7), 'unseen': 'Sadri', 'tied': [1.0], 'swapped': [0.0]}
+2931 s {'split': (0, 3, 4, 7), 'unseen': 'Ribet', 'tied': [1.0], 'swapped': [0.0]}
+ResNet-18 trained end to end: tied 1.000, swapped 0.000, equal dose 0.586 (20 trainings)

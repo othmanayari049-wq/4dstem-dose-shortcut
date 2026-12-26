@@ -1,0 +1,24 @@
+base    100 ratio 1: unseen lab 0.316 (0.112-0.451), 8 datasets, 35 splits
+base    100 ratio 1.2: unseen lab 0.930 (0.886-0.962), 8 datasets, 35 splits
+base    100 ratio 1.5: unseen lab 0.999 (0.998-1.000), 8 datasets, 35 splits
+base    100 ratio 2: unseen lab 1.000 (1.000-1.000), 8 datasets, 35 splits
+base    300 ratio 1: unseen lab 0.353 (0.128-0.576), 8 datasets, 35 splits
+base    300 ratio 1.2: unseen lab 0.946 (0.900-0.977), 8 datasets, 35 splits
+base    300 ratio 1.5: unseen lab 1.000 (0.999-1.000), 8 datasets, 35 splits
+base    300 ratio 2: unseen lab 1.000 (0.999-1.000), 8 datasets, 35 splits
+base   1000 ratio 1: unseen lab 0.398 (0.108-0.731), 8 datasets, 35 splits
+base   1000 ratio 1.2: unseen lab 0.901 (0.802-0.961), 8 datasets, 35 splits
+base   1000 ratio 1.5: unseen lab 0.998 (0.992-1.000), 8 datasets, 35 splits
+base   1000 ratio 2: unseen lab 1.000 (0.999-1.000), 8 datasets, 35 splits
+base   3000 ratio 1: unseen lab 0.429 (0.060-0.800), 7 datasets, 35 splits
+base   3000 ratio 1.2: unseen lab 0.696 (0.491-0.943), 7 datasets, 35 splits
+base   3000 ratio 1.5: unseen lab 0.912 (0.749-0.993), 7 datasets, 35 splits
+base   3000 ratio 2: unseen lab 0.967 (0.839-1.000), 7 datasets, 35 splits
+base  10000 ratio 1: unseen lab 0.396 (0.023-0.651), 6 datasets, 10 splits
+base  10000 ratio 1.2: unseen lab 0.478 (0.255-0.705), 6 datasets, 10 splits
+base  10000 ratio 1.5: unseen lab 0.599 (0.373-0.729), 6 datasets, 10 splits
+base  10000 ratio 2: unseen lab 0.688 (0.427-0.839), 6 datasets, 10 splits
+0 of 8 labs break the pattern: unseen lab that follows it 1.000, unseen lab that breaks it nan
+1 of 8 labs break the pattern: unseen lab that follows it 0.831, unseen lab that breaks it 0.000
+2 of 8 labs break the pattern: unseen lab that follows it 0.633, unseen lab that breaks it 0.089
+3 of 8 labs break the pattern: unseen lab that follows it 0.475, unseen lab that breaks it 0.146

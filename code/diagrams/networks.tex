@@ -1,0 +1,34 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}\usepackage{tikz,amsmath,graphicx,sansmath}\sansmath
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds}
+\definecolor{B}{HTML}{2166AC}\definecolor{O}{HTML}{E66101}\definecolor{T}{HTML}{1B9E77}\definecolor{G}{HTML}{8A8A8A}\definecolor{K}{HTML}{1A1A1A}
+\tikzset{every node/.style={font=\footnotesize,text=K},ar/.style={-{Latex[length=1.7mm]},line width=.6pt,draw=K!75},ttl/.style={font=\footnotesize\bfseries},tag/.style={font=\small\bfseries},bx/.style={draw=K!45,line width=.5pt,rounded corners=1.5pt,align=center,inner sep=3pt},sm/.style={font=\scriptsize}}
+\newcommand{\im}[2]{\includegraphics[width=#2]{#1.png}}
+\begin{document}
+\newcommand{\blk}[7]{% x y w h depth colour name
+ \begin{scope}[shift={(#1,#2)}]\fill[#6!30,draw=#6!80!black,line width=.35pt] (0,-#4/2) rectangle (#3,#4/2);
+ \fill[#6!45,draw=#6!80!black,line width=.35pt] (0,#4/2)--(#5,#4/2+#5)--(#3+#5,#4/2+#5)--(#3,#4/2)--cycle;\fill[#6!60,draw=#6!80!black,line width=.35pt] (#3,-#4/2)--(#3+#5,-#4/2+#5)--(#3+#5,#4/2+#5)--(#3,#4/2)--cycle;\coordinate (#7w) at (0,0);\coordinate (#7e) at (#3+#5,#5/2);\end{scope}}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[tag] at (-.35,1.75) {(a)};\node[ttl,anchor=west] at (-.1,1.75) {CNN (two-dimensional)};
+\node[inner sep=0] (i) at (.65,0) {\im{grid}{1.75cm}};\node[sm,align=center] at (.65,-1.32) {pattern\\48 $\times$ 48};
+\blk{2.35}{0}{.24}{1.7}{.34}{B}{a}\blk{4.05}{0}{.42}{1.05}{.24}{B}{b}\blk{5.85}{0}{.72}{.62}{.16}{B}{c}
+\node[sm,align=center] at (2.6,-1.32) {12 maps\\24 $\times$ 24};\node[sm,align=center] at (4.4,-1.32) {24 maps\\12 $\times$ 12};\node[sm,align=center] at (6.3,-1.32) {48 maps\\6 $\times$ 6};
+\draw[ar] (1.6,0)--(2.3,0);\draw[ar] (2.98,0)--(4.0,0);\draw[ar] (4.76,0)--(5.8,0);
+\foreach \y in {-.72,-.48,...,.75}{\fill[T!55,draw=T!80!black,line width=.3pt] (7.95,\y) rectangle (8.15,\y+.2);}
+\draw[ar] (6.78,0)--(7.85,0);\node[sm,align=center] at (8.05,-1.32) {average\\48 values};
+\node[circle,draw=K!70,fill=B!30,minimum size=4.2mm,inner sep=0] (o1) at (9.75,.42) {};\node[circle,draw=K!70,fill=O!35,minimum size=4.2mm,inner sep=0] (o0) at (9.75,-.42) {};
+\draw[K!55,line width=.4pt] (8.2,.55)--(o1) (8.2,-.55)--(o1) (8.2,.55)--(o0) (8.2,-.55)--(o0);\node[sm,anchor=west] at (10.0,.42) {label 1};\node[sm,anchor=west] at (10.0,-.42) {label 0};
+\node[sm,align=left,anchor=west] at (11.55,0) {each blue block:\\3 $\times$ 3 convolution,\\batch normalisation,\\ReLU, 2 $\times$ 2 maximum};
+\begin{scope}[shift={(0,-4.05)}]
+\node[tag] at (-.35,1.45) {(b)};\node[ttl,anchor=west] at (-.1,1.45) {Polar network (one-dimensional, blind to rotation)};
+\node[inner sep=0] at (.65,0) {\im{grid}{1.5cm}};\node[sm,align=center] at (.65,-1.15) {pattern};
+\node[inner sep=0] (p) at (3.3,0) {\includegraphics[width=2.1cm,height=.72cm]{polar.png}};\node[sm] at (3.3,.55) {angle, 48 steps};\node[sm,rotate=90] at (2.08,0) {12 rings};\node[sm,align=center] at (3.3,-1.15) {unrolled into rings\\and angles};
+\draw[ar] (1.45,0)--(1.92,0);\draw[ar] (4.4,0)--(4.95,0);
+\foreach \k in {0,1,2}{\fill[B!30,draw=B!80!black,line width=.35pt] (5.0+.09*\k,-.42+.09*\k) rectangle (6.0+.09*\k,.24+.09*\k);\fill[B!30,draw=B!80!black,line width=.35pt] (6.95+.09*\k,-.42+.09*\k) rectangle (7.95+.09*\k,.24+.09*\k);}
+\node[sm,align=center] at (5.6,-1.15) {circular\\convolution 13};\node[sm,align=center] at (7.55,-1.15) {circular\\convolution 7};\draw[ar] (6.22,0)--(6.9,0);\draw[ar] (8.17,0)--(8.85,0);
+\node[bx,fill=T!16,draw=T!80!black,align=center] (q) at (9.75,0) {mean and\\variance\\over angle};\node[sm,align=center] at (9.75,-1.15) {108 values};
+\draw[ar] (3.3,.75)--(3.3,1.02)-|(q.north);\node[sm] at (6.5,1.17) {ring means};
+\node[circle,draw=K!70,fill=B!30,minimum size=4.2mm,inner sep=0] (r1) at (11.95,.36) {};\node[circle,draw=K!70,fill=O!35,minimum size=4.2mm,inner sep=0] (r0) at (11.95,-.36) {};
+\draw[ar] (q.east)--(r1);\draw[ar] (q.east)--(r0);\node[sm,anchor=west] at (12.2,.36) {label 1};\node[sm,anchor=west] at (12.2,-.36) {label 0};
+\end{scope}
+\end{tikzpicture}\end{document}

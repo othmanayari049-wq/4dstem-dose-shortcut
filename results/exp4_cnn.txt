@@ -1,0 +1,12 @@
+cnn raw counts              tied   unseen lab 1.000  swapped 0.000
+cnn raw counts              equal  unseen lab 0.291
+cnn divide by total         tied   unseen lab 1.000  swapped 0.000
+cnn divide by total         equal  unseen lab 0.292
+cnn divide by maximum       tied   unseen lab 1.000  swapped 0.000
+cnn z-score                 tied   unseen lab 0.989  swapped 0.007
+cnn log, scaled to max      tied   unseen lab 1.000  swapped 0.000
+cnn square root of share    tied   unseen lab 1.000  swapped 0.000
+cnn clip 1-99 % to 0-1      tied   unseen lab 1.000  swapped 0.000
+cnn median filter 3x3       tied   unseen lab 1.000  swapped 0.000
+cnn Gaussian blur (2 px)    tied   unseen lab 0.486  swapped 0.326
+cnn bin 4x4                 tied   unseen lab 0.601  swapped 0.228

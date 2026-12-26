@@ -1,0 +1,1 @@
+vit_small_patch14_dinov2.lvd142m: unseen lab, ratio 2: tied 0.999, swapped 0.001, equal dose 0.371  (280 runs)

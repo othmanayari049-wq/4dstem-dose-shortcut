@@ -1,0 +1,8 @@
+simple  dose tied to label (5:1)   usual doses: 1.00/1.00  equal, low: 0.50/0.50  equal, high: 0.50/0.50  swapped doses: 0.00/0.00
+simple  matched dose              usual doses: 0.30/0.77  equal, low: 0.54/0.58  equal, high: 0.50/0.50  swapped doses: 0.74/0.31
+simple  random low dose           usual doses: 0.42/0.58  equal, low: 0.54/0.55  equal, high: 0.54/0.63  swapped doses: 0.67/0.60
+simple  ideal: all at high dose   usual doses: 0.27/0.81  equal, low: 0.50/0.50  equal, high: 0.53/0.70  swapped doses: 0.76/0.39
+network dose tied to label (5:1)   usual doses: 1.00/1.00  equal, low: 0.50/0.50  equal, high: 0.50/0.50  swapped doses: 0.00/0.00
+network matched dose              usual doses: 0.32/0.43  equal, low: 0.57/0.60  equal, high: 0.50/0.62  swapped doses: 0.76/0.78
+network random low dose           usual doses: 0.57/0.44  equal, low: 0.53/0.55  equal, high: 0.57/0.61  swapped doses: 0.52/0.72
+network ideal: all at high dose   usual doses: 0.30/0.83  equal, low: 0.50/0.52  equal, high: 0.74/0.74  swapped doses: 0.94/0.43

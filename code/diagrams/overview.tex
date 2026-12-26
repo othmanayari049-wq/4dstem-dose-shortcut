@@ -1,0 +1,43 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}\usepackage{tikz,amsmath,graphicx,sansmath}\sansmath
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds}
+\definecolor{B}{HTML}{2166AC}\definecolor{O}{HTML}{E66101}\definecolor{T}{HTML}{1B9E77}\definecolor{G}{HTML}{8A8A8A}\definecolor{K}{HTML}{1A1A1A}
+\tikzset{every node/.style={font=\footnotesize,text=K},ar/.style={-{Latex[length=1.7mm]},line width=.6pt,draw=K!75},ttl/.style={font=\footnotesize\bfseries},tag/.style={font=\small\bfseries},bx/.style={draw=K!45,line width=.5pt,rounded corners=1.5pt,align=center,inner sep=3pt},sm/.style={font=\scriptsize}}
+\newcommand{\im}[2]{\includegraphics[width=#2]{#1.png}}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+% (a) where the link comes from
+\node[tag] at (-.15,5.75) {(a)};\node[ttl,anchor=west] at (.1,5.75) {How dose becomes linked to the material};
+\foreach \x/\c/\n/\e/\a in {1.0/B/robust crystal/many electrons/.95,3.9/O/beam-sensitive/few electrons/.32}{
+ \fill[\c,opacity=\a*.55] (\x-.32,5.25)--(\x+.32,5.25)--(\x+.03,4.35)--(\x-.03,4.35)--cycle;
+ \fill[\c!22,draw=\c!70,line width=.4pt] (\x-.85,4.22) rectangle (\x+.85,4.35);
+ \fill[\c,opacity=\a*.28] (\x-.03,4.22)--(\x+.03,4.22)--(\x+.62,3.35)--(\x-.62,3.35)--cycle;
+ \draw[K!70,line width=.6pt] (\x-.85,3.3)--(\x+.85,3.3);
+ \node[sm,text=\c!85!black,anchor=west] at (\x+.32,5.05) {\e};\node[sm,anchor=west] at (\x+.88,4.28) {};
+ \node[sm,anchor=north] at (\x,3.27) {detector};}
+\node[inner sep=0] at (.45,2.25) {\im{raw_NaNbO3}{1.12cm}};\node[inner sep=0] at (1.62,2.25) {\im{raw_La3Ni2O7}{1.12cm}};
+\node[inner sep=0] at (3.32,2.25) {\im{raw_MIL101}{1.12cm}};\node[inner sep=0] at (4.49,2.25) {\im{raw_MOSS6}{1.12cm}};
+\node[ttl,text=B] at (1.0,1.4) {robust};\node[ttl,text=O] at (3.9,1.4) {beam-sensitive};
+\node[sm,align=center] at (2.45,.8) {a model may learn ``smooth or noisy''\\instead of the diffraction};
+% (b) design
+\begin{scope}[shift={(6.35,0)}]
+\node[tag] at (-.15,5.75) {(b)};\node[ttl,anchor=west] at (.1,5.75) {Test with labels that mean nothing};
+\node[bx,fill=K!4,minimum width=2.35cm] (s) at (1.15,4.72) {8 robust scans,\\5 source groups};
+\node[bx,fill=K!4,minimum width=2.35cm] (l) at (1.15,3.42) {common grid,\\label 0 or 1 at random};
+\node[bx,fill=K!4,minimum width=2.35cm] (d) at (1.15,2.12) {remove electrons:\\dose follows label};
+\draw[ar] (s)--(l);\draw[ar] (l)--(d);
+\node[ttl] at (4.45,5.25) {train on 4 groups};
+\node[sm,text=B,anchor=north west] at (5.5,4.5) {label 1};\node[sm,text=O,anchor=north west] at (5.5,3.4) {label 0};
+\foreach \f/\x in {NaNbO3/3.95,La3Ni2O7/4.98}{\node[inner sep=0] at (\x,4.55) {\im{g_\f_2000}{.95cm}};}
+\foreach \f/\x in {Diamond/3.95,STOEMPAD/4.98}{\node[inner sep=0] at (\x,3.45) {\im{g_\f_1000}{.95cm}};}
+\node[sm] at (4.47,4.0) {};\node[sm,anchor=west] at (5.5,4.55) {2000 e$^-$};\node[sm,anchor=west] at (5.5,3.45) {1000 e$^-$};
+\node[bx,fill=T!14,draw=T,minimum width=1.9cm] (m) at (4.47,2.12) {classifier};
+\draw[ar] (d)--(m);\draw[ar] (4.47,2.9)--(m);
+\node[ttl] at (8.75,5.25) {test on the unseen group};
+\node[inner sep=0] at (7.8,4.3) {\im{g_SrYbF5_2000}{.95cm}};\node[inner sep=0] at (7.8,2.55) {\im{g_SrYbF5_1000}{.95cm}};
+\node[anchor=west,align=left,sm] at (8.4,4.3) {\textbf{usual dose} (2000 e$^-$)\\accuracy \textcolor{B}{\textbf{1.00}}};
+\node[anchor=west,align=left,sm] at (8.4,2.55) {\textbf{dose swapped} (1000 e$^-$)\\accuracy \textcolor{O}{\textbf{0.00}}};
+\draw[ar] (m.east)--(6.75,2.12)|-(7.25,4.3);\draw[ar] (6.75,2.55)--(7.25,2.55);
+\node[bx,fill=O!9,draw=O!70,text width=9.9cm] at (5.45,.8) {same scan, same crystal, same true label: the answer follows the number of electrons};
+\end{scope}
+\end{tikzpicture}\end{document}

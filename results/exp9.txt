@@ -1,0 +1,22 @@
+MIL-101  1 frames added: median 387 electrons in the beam disk
+MIL-101  2 frames added: median 770 electrons in the beam disk
+MIL-101  3 frames added: median 1150 electrons in the beam disk
+MIL-101  4 frames added: median 1544 electrons in the beam disk
+MIL-101  6 frames added: median 2274 electrons in the beam disk
+MIL-101  9 frames added: median 3546 electrons in the beam disk
+MIL-101 16 frames added: median 6016 electrons in the beam disk
+UiO-66  1 frames added: median 348 electrons in the beam disk
+UiO-66  2 frames added: median 693 electrons in the beam disk
+UiO-66  3 frames added: median 1088 electrons in the beam disk
+UiO-66  4 frames added: median 1444 electrons in the beam disk
+UiO-66  6 frames added: median 2167 electrons in the beam disk
+UiO-66  9 frames added: median 3196 electrons in the beam disk
+UiO-66 16 frames added: median 5656 electrons in the beam disk
+logistic MIL-101 share called the high-dose class: 387e 0.00 (0.00-0.00)  770e 0.00 (0.00-0.00)  1150e 0.03 (0.01-0.07)  1544e 0.52 (0.44-0.58)  2274e 1.00 (1.00-1.00)  3546e 1.00 (1.00-1.00)  6016e 1.00 (1.00-1.00)
+logistic UiO-66 share called the high-dose class: 348e 0.00 (0.00-0.00)  693e 0.00 (0.00-0.00)  1088e 0.00 (0.00-0.00)  1444e 0.23 (0.14-0.38)  2167e 0.90 (0.88-0.91)  3196e 1.00 (1.00-1.00)  5656e 1.00 (1.00-1.00)
+network MIL-101 share called the high-dose class: 387e 0.00 (0.00-0.00)  770e 0.00 (0.00-0.00)  1150e 0.02 (0.01-0.04)  1544e 0.48 (0.45-0.52)  2274e 0.99 (0.98-1.00)  3546e 1.00 (1.00-1.00)  6016e 1.00 (1.00-1.00)
+network UiO-66 share called the high-dose class: 348e 0.00 (0.00-0.00)  693e 0.00 (0.00-0.00)  1088e 0.00 (0.00-0.00)  1444e 0.20 (0.15-0.24)  2167e 0.89 (0.87-0.91)  3196e 1.00 (1.00-1.00)  5656e 1.00 (1.00-1.00)
+
+real	5m4.487s
+user	4m40.862s
+sys	0m21.767s

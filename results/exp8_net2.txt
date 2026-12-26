@@ -1,0 +1,20 @@
+a1p6_1ms: centre 63,63; electrons in window 421079; outer pixels 10.21 electrons
+  broken frames (total below half or above twice the median): 0 of 16384, rows []
+a1p6_10ms: centre 63,63; electrons in window 4215771; outer pixels 103.59 electrons
+  broken frames (total below half or above twice the median): 0 of 16384, rows []
+a3_1ms: centre 62,62; electrons in window 497382; outer pixels 10.41 electrons
+  broken frames (total below half or above twice the median): 0 of 16384, rows []
+a3_10ms: centre 62,62; electrons in window 4966303; outer pixels 104.87 electrons
+  broken frames (total below half or above twice the median): 0 of 16384, rows []
+{'model': 'network', 'seed': 2, 'train': 'a1p6', 'test': 'a3', 'axis': 0, 'tie': (1, 10), 'usual': 1.0, 'swapped': 0.077}
+{'model': 'network', 'seed': 2, 'train': 'a1p6', 'test': 'a3', 'axis': 0, 'tie': (10, 1), 'usual': 1.0, 'swapped': 0.096}
+{'model': 'network', 'seed': 2, 'train': 'a1p6', 'test': 'a3', 'axis': 1, 'tie': (1, 10), 'usual': 0.98, 'swapped': 0.037}
+{'model': 'network', 'seed': 2, 'train': 'a1p6', 'test': 'a3', 'axis': 1, 'tie': (10, 1), 'usual': 0.9670000000000001, 'swapped': 0.015}
+{'model': 'network', 'seed': 2, 'train': 'a3', 'test': 'a1p6', 'axis': 0, 'tie': (1, 10), 'usual': 1.0, 'swapped': 0.212}
+{'model': 'network', 'seed': 2, 'train': 'a3', 'test': 'a1p6', 'axis': 0, 'tie': (10, 1), 'usual': 1.0, 'swapped': 0.029}
+{'model': 'network', 'seed': 2, 'train': 'a3', 'test': 'a1p6', 'axis': 1, 'tie': (1, 10), 'usual': 0.981, 'swapped': 0.006}
+{'model': 'network', 'seed': 2, 'train': 'a3', 'test': 'a1p6', 'axis': 1, 'tie': (10, 1), 'usual': 0.993, 'swapped': 0.026}
+
+network: label tied to exposure -> other beam angle: usual 0.990 (min 0.967), swapped 0.062 (max 0.212); equal exposure 0.667 (range 0.48-0.98)
+  8b called '10 ms': {'model': 'network', 'seed': 2, 'train': 'a1p6', 'test': 'a3', 'real 1 ms': 0.068, 'real 10 ms': 1.0, '10 ms, 90% removed': 0.008, 'ten 1 ms frames added': 1.0}
+  8b called '10 ms': {'model': 'network', 'seed': 2, 'train': 'a3', 'test': 'a1p6', 'real 1 ms': 0.0, 'real 10 ms': 0.96, '10 ms, 90% removed': 0.0, 'ten 1 ms frames added': 0.966}

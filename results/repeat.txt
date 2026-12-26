@@ -1,0 +1,5 @@
+ratio 1: unseen lab / swapped in 3 fresh repeats [[0.391, 0.393], [0.388, 0.39], [0.395, 0.389]]
+ratio 1.2: unseen lab / swapped in 3 fresh repeats [[0.913, 0.059], [0.907, 0.065], [0.907, 0.06]]
+ratio 1.5: unseen lab / swapped in 3 fresh repeats [[0.999, 0.001], [0.998, 0.001], [0.998, 0.001]]
+ratio 2: unseen lab / swapped in 3 fresh repeats [[1.0, 0.0], [1.0, 0.0], [1.0, 0.0]]
+dose-only rule, balanced accuracy on unseen labs 0.917 {'STO-Merlin': 1, 'STO-EMPAD': 1, 'NaNbO3': 1, 'La3Ni2O7': 1, 'Si': 1, 'Diamond': 1, 'PdH-500k': 1, 'SrYbF5': 1, 'MOSS-6': 1, 'Zr-BTB': 1, 'MIL-101': 1, 'UiO-66': 1, 'Zeolite-Beta': 1, 'Apoferritin': 0}

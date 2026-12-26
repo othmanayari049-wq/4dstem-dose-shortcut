@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+STO-Merlin 9 s
+STO-EMPAD 18 s
+NaNbO3 27 s
+La3Ni2O7 36 s
+Si 45 s
+Diamond 54 s
+PdH-500k 63 s
+SrYbF5 72 s
+resnet18.a1_in1k: unseen lab, ratio 2: tied 0.993, swapped 0.003, equal dose 0.386  (280 runs)
+
+real	1m20.825s
+user	1m19.060s
+sys	0m0.496s
